@@ -1,4 +1,4 @@
-# Sagar Shah
+# Sagar Lalchand Shah
 Full-Stack Developer | EdTech Founder | Technical Mentor
 
 While the core codebases for my enterprise platforms, commercial EdTech products, and financial systems remain in private repositories, this profile highlights my technical stack, public tooling, and leadership in robotics mentorship.
